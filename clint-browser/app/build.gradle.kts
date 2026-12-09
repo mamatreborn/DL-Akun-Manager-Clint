@@ -29,11 +29,9 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = !skipMinify
-            isShrinkResources = !skipMinify
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
         debug {
-            isDebuggable = true
         }
     }
 
