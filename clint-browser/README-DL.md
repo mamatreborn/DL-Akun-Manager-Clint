@@ -5,8 +5,7 @@ Folder ini adalah source Clint Browser **v1.2.7-r2**
 yang **diubah menjadi Android library** (`com.android.library`) supaya
 bisa dipakai DL Akun Manager sebagai AAR — tanpa instal terpisah.
 
-Yang diubah dari source asli (semua dicatat di `CATATAN-PERUBAHAN-ID.md`
-bagian v0.6.7-ID-clintlib):
+Yang diubah dari source asli:
 
 - `app/build.gradle.kts`: application → library; applicationId, version,
   splits, signing, dan flavors dihapus; `IS_FOSS=false` dipertahankan.
