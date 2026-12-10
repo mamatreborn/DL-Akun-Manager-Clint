@@ -183,6 +183,12 @@ jobs:
           # outputs/apk/arm64/debug/). Nama lama membuat `cp` gagal
           # setelah APK berhasil dibuat.
           cp src-tauri/gen/android/app/build/outputs/apk/arm64/debug/*.apk "$RUNNER_TEMP/account-manager-debug.apk"
+      - name: Show manifest merger report on failure
+        if: failure()
+        run: |
+          echo "=== Laporan merger manifest (kalau ada) ==="
+          find src-tauri/gen/android/app/build -name "*manifest-merger*" 2>/dev/null
+          cat src-tauri/gen/android/app/build/outputs/logs/manifest-merger-arm64-debug-report.txt 2>/dev/null || echo "Laporan merger tidak ditemukan"
       - name: Build release APK
         if: env.APK_VARIANT == 'release'
         run: |

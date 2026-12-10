@@ -17,7 +17,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        minSdk = 26
+        minSdk = 24
         // Dulu flavor github: IS_FOSS=false. Flavor dihapus (library yang
         // dipakai aplikasi tanpa flavor tidak boleh punya flavor).
         buildConfigField("boolean", "IS_FOSS", "false")
